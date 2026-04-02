@@ -1,0 +1,13 @@
+name: "medieval-house"
+description: "中世ヨーロッパの民家 — 木骨造りの2階建て住居"
+category: "medieval"
+palette: "medieval"
+maxSize:
+  width: 9
+  height: 8
+  depth: 9
+prompt: |
+  中世ヨーロッパ風の木骨造り（ハーフティンバー）の民家を設計してください。
+  1階は石造り、2階はオーク材とテラコッタの木骨構造。
+  屋根はスプルースの階段で切妻屋根を表現。
+  正面にドアと窓、内部に暖炉を配置してください。

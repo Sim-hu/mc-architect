@@ -1,0 +1,13 @@
+name: "japanese-castle-gate"
+description: "和風城門 — 石垣の上に木造の門構え、瓦屋根付き"
+category: "japanese"
+palette: "japanese-castle"
+maxSize:
+  width: 15
+  height: 12
+  depth: 8
+prompt: |
+  和風の城門を設計してください。
+  石垣の基礎の上に、太い柱で支えられた木造の門を配置。
+  屋根はダークプリズマリンの階段ブロックで瓦屋根を表現。
+  門の両側に壁を配置し、ランタンで照明を追加してください。

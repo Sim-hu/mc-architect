@@ -1,0 +1,21 @@
+bot:
+  host: "localhost"
+  port: 25565
+  username: "Architect"
+  version: "1.19.4"
+
+llm:
+  endpoint: "http://localhost:11434/v1"
+  model: "qwen2.5-coder:32b"
+  temperature: 0.3
+  max_tokens: 8192
+
+builder:
+  blocks_per_second: 20
+  max_reach: 4.5
+  retry_count: 3
+  chunk_size: 16
+
+palette:
+  target_version: "1.19.4"
+  default: "japanese-castle"

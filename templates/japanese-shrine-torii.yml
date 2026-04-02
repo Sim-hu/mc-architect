@@ -1,0 +1,12 @@
+name: "japanese-shrine-torii"
+description: "鳥居 — 赤いコンクリートで伝統的な鳥居を再現"
+category: "japanese"
+palette: "japanese-shrine"
+maxSize:
+  width: 7
+  height: 8
+  depth: 3
+prompt: |
+  伝統的な鳥居を設計してください。
+  2本の赤い柱と、上部に2段の横木（笠木と貫）を配置。
+  赤いコンクリートブロックを使用し、対称的に設計してください。

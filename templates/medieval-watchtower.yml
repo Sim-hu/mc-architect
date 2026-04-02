@@ -1,0 +1,13 @@
+name: "medieval-watchtower"
+description: "中世の見張り塔 — 円形の石造り望楼"
+category: "medieval"
+palette: "medieval"
+maxSize:
+  width: 7
+  height: 15
+  depth: 7
+prompt: |
+  中世風の見張り塔を設計してください。
+  円形の石レンガの壁で構成し、上部に展望台を配置。
+  各階に窓（ガラスペイン）を設け、らせん状の階段で繋いでください。
+  最上部に柵と松明を配置し、旗を立てる場所を確保。
